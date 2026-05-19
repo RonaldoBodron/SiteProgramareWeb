@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--<persoane xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="persoane.xsd">-->
+<!DOCTYPE persoane SYSTEM "persoane.dtd"> 
+<persoane>
+    <persoana id="p1">
+        <nume>Popescu</nume>
+        <prenume>Ion</prenume>
+        <varsta>23</varsta>
+        <adresa>
+            <strada>Principala</strada> 
+            <numar>3</numar>
+            <localitate>Letcani</localitate>
+            <judet>Iasi</judet>
+            <tara>Romania</tara>
+        </adresa>
+        <liceu>
+            <nume>Colegiul Stefan Cel Mare</nume>
+            <adresa>
+                <strada>Strada a</strada>
+                <numar>10</numar>
+                <localitate>Iasi</localitate>
+                <judet>Iasi</judet>
+                <tara>Romania</tara>
+            </adresa>
+        </liceu>
+        <facultate>
+            <nume>AC</nume>
+            <adresa>
+                <strada>Strada b</strada>
+                <numar>5</numar>
+                <localitate>Iasi</localitate>
+                <judet>Iasi</judet>
+                <tara>Romania</tara>
+            </adresa>
+        </facultate>
+        <universitate>
+            <nume>TUIASI</nume>
+            <adresa>
+                <strada>Strada c</strada>
+                <numar>2</numar>
+                <localitate>Iasi</localitate>
+                <judet>Iasi</judet>
+                <tara>Romania</tara>
+            </adresa>
+        </universitate>
+    </persoana>
+
+    <persoana id="p2">
+        <nume>Ionescu</nume>
+        <prenume>Alin</prenume>
+        <varsta>20</varsta>
+        <adresa>
+            <strada>Lalelelor</strada>
+            <numar>1</numar>
+            <localitate>Vanatori</localitate>
+            <judet>Neamt</judet>
+            <tara>Romania</tara>
+        </adresa>
+        <liceu>
+            <nume>Colegiul Ion Creanga</nume>
+            <adresa>
+                <strada>Strada d</strada>
+                <numar>7</numar>
+                <localitate>Piatra Neamt</localitate>
+                <judet>Neamt</judet>
+                <tara>Romania</tara>
+            </adresa>
+        </liceu>
+        <facultate>
+            <nume>Electronica</nume>
+            <adresa>
+                <strada>Strada e</strada>
+                <numar>4</numar>
+                <localitate>Cluj-Napoca</localitate>
+                <judet>Cluj</judet>
+                <tara>Romania</tara>
+            </adresa>
+        </facultate>
+        <universitate>
+            <nume>UTCN</nume>
+            <adresa>
+                <strada>Strada f</strada>
+                <numar>12</numar>
+                <localitate>Cluj-Napoca</localitate>
+                <judet>Cluj</judet>
+                <tara>Romania</tara>
+            </adresa>
+        </universitate>
+    </persoana>
+
+    <persoana id="p3">
+        <nume>Florescu</nume>
+        <prenume>Andrei</prenume>
+        <varsta>29</varsta>
+        <adresa>
+            <strada>Livezilor</strada>
+            <numar>8</numar>
+            <localitate>Timisesti</localitate>
+            <judet>Neamt</judet>
+            <tara>Romania</tara>
+        </adresa>
+        <liceu>
+            <nume>Colegiul Gheorghe Lazar</nume>
+            <adresa>
+                <strada>Strada g</strada>
+                <numar>15</numar>
+                <localitate>Piatra Neamt</localitate>
+                <judet>Neamt</judet>
+                <tara>Romania</tara>
+            </adresa>
+        </liceu>
+        <facultate>
+            <nume>Constructii</nume>
+            <adresa>
+                <strada>Strada h</strada>
+                <numar>9</numar>
+                <localitate>Bucuresti</localitate>
+                <judet>Bucuresti</judet>
+                <tara>Romania</tara>
+            </adresa>
+        </facultate>
+        <universitate>
+            <nume>UPB</nume>
+            <adresa>
+                <strada>Strada i</strada>
+                <numar>3</numar>
+                <localitate>Bucuresti</localitate>
+                <judet>Bucuresti</judet>
+                <tara>Romania</tara>
+            </adresa>
+        </universitate>
+    </persoana>
+</persoane>

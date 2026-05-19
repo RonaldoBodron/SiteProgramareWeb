@@ -1,0 +1,74 @@
+<section>
+    <h2>Bine ați venit!</h2>
+    <p>
+        <strong>Completați formularul de mai jos pentru a vă crea un profil personal pe site-ul nostru BMW.
+        Informațiile furnizate ne vor ajuta să personalizăm experiența dumneavoastră și să vă ținem la curent cu noutățile despre modelele BMW.</strong>
+    </p>
+    <form>
+        <fieldset>
+            <legend>Informații generale</legend>
+            Nume utilizator:<br>
+            <input type="text" name="username" id="username"><br><br>
+            Parolă:<br>
+            <input type="password" name="password" id="password"><br><br>
+            Nume:<br>
+            <input type="text" name="nume"><br><br>
+            Prenume:<br>
+            <input type="text" name="prenume"><br><br>
+            Email:<br>
+            <input type="email" name="email"><br><br>
+            Telefon:<br>
+            <input type="tel" name="telefon"><br><br>
+        </fieldset>
+        <fieldset>
+            <legend>Informații personale</legend>
+            Sex:<br>
+            <select name="sex">
+                <option value="masculin">Masculin</option>
+                <option value="feminin">Feminin</option>
+                <option value="altul">Altul</option>
+            </select><br><br>
+            Mâncarea preferată:<br>
+            <input list="mancaruri" name="mancare">
+            <datalist id="mancaruri">
+                <option value="Pizza"></option>
+                <option value="Paste"></option>
+                <option value="Salată"></option>
+                <option value="Sushi"></option>
+                <option value="Friptură"></option>
+            </datalist><br><br>
+            Culoarea preferată:<br>
+            <input type="color" name="culoare"><br><br>
+            Data nașterii:<br>
+            <input type="date" name="data_nasterii"><br><br>
+            Ora nașterii:<br>
+            <input type="time" name="ora_nasterii"><br><br>
+            Vârsta:<br>
+            <input type="range" name="varsta" min="0" max="100"
+                oninput="document.getElementById('valoare_varsta').innerText = this.value">
+            <span id="valoare_varsta">0</span> ani<br><br>
+            Adresa paginii personale:<br>
+            <input type="url" name="pagina_personala"><br><br>
+            Descriere:<br>
+            <textarea name="descriere" rows="4" cols="40"></textarea><br><br>
+        </fieldset>
+        <input type="button" value="Înregistrează" onclick="inregistreazaUtilizator()">
+        <p id="mesajInregistrare"></p>
+        <script>
+            function inregistreazaUtilizator() {
+                var username = document.getElementById("username").value;
+                var password = document.getElementById("password").value;
+                var date = JSON.stringify({"utilizator": username, "parola": password});
+                var xhttp = new XMLHttpRequest();
+                xhttp.onreadystatechange = function() {
+                    if (this.readyState == 4 && this.status == 200) {
+                        document.getElementById("mesajInregistrare").innerHTML = "Utilizator înregistrat cu succes!";
+                    }
+                };
+                xhttp.open("POST", "/api/utilizatori", true);
+                xhttp.setRequestHeader("Content-Type", "application/json");
+                xhttp.send(date);
+            }
+        </script>
+    </form>
+</section>

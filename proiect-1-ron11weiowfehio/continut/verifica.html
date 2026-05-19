@@ -1,0 +1,36 @@
+<section>
+    <h2>Verificare utilizator</h2>
+    <label>Nume utilizator:</label><br>
+    <input type="text" id="utilizator"><br><br>
+    <label>Parolă:</label><br>
+    <input type="password" id="parola"><br><br>
+    <input type="button" value="Verifică" onclick="verificaUtilizator()">
+    <p id="rezultat"></p>
+
+    <script>
+    function verificaUtilizator() {
+        var xhttp = new XMLHttpRequest();
+        xhttp.onreadystatechange = function() {
+            if (this.readyState == 4 && this.status == 200) {
+                var utilizatori = JSON.parse(this.responseText);
+                var utilizator = document.getElementById("utilizator").value;
+                var parola = document.getElementById("parola").value;
+                var gasit = false;
+                for (var i = 0; i < utilizatori.length; i++) {
+                    if (utilizatori[i].utilizator == utilizator && utilizatori[i].parola == parola) {
+                        gasit = true;
+                        break;
+                    }
+                }
+                if (gasit) {
+                    document.getElementById("rezultat").innerHTML = "Utilizator și parolă corecte!";
+                } else {
+                    document.getElementById("rezultat").innerHTML = "Utilizator sau parolă greșite!";
+                }
+            }
+        };
+        xhttp.open("GET", "resurse/utilizatori.json", true);
+        xhttp.send();
+    }
+    </script>
+</section>

@@ -1,0 +1,57 @@
+<section>
+<h2>Informații despre sistem</h2>
+
+<p id="data"></p>
+<p id="url"></p>
+<p id="browser"></p>
+<p id="os"></p>
+<p id="locatie"></p>
+
+</section>
+
+<section>
+<h2>Desen pe canvas</h2>
+
+<label>Culoare contur:</label>
+<input type="color" id="culoareContur"><br><br>
+
+<label>Culoare umplere:</label>
+<input type="color" id="culoareFill"><br><br>
+
+<canvas id="canvas" width="500" height="300"
+style="border:1px solid black;">
+</canvas>
+
+<p>Click de două ori pentru a desena un dreptunghi</p>
+
+</section>
+
+<section>
+<h2>Modificare tabel</h2>
+
+<label>Poziție:</label>
+<input type="number" id="pozitie"><br><br>
+
+<label>Culoare:</label>
+<input type="color" id="culoareTabel"><br><br>
+
+<label>Text:</label>
+<input type="text" id="textCelula"><br><br>
+
+<input type="button" value="Adaugă linie" onclick="adaugaLinie()">
+<input type="button" value="Adaugă coloană" onclick="adaugaColoana()">
+
+<br><br>
+
+<table id="tabel">
+<tr>
+<td>BMW X5</td>
+<td>SUV</td>
+</tr>
+<tr>
+<td>BMW Seria 3</td>
+<td>Sedan</td>
+</tr>
+</table>
+
+</section>

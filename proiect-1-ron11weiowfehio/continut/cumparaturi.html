@@ -1,0 +1,21 @@
+<section>
+    <h2>Cumpărături</h2>
+    <label>Modalitate salvare:</label><br>
+    <select id="modalitate">
+        <option value="localStorage">localStorage</option>
+        <option value="indexedDB">IndexedDB</option>
+    </select><br><br>
+    <label>Nume Produs:</label><br>
+    <input type="text" id="numeProdus"><br><br>
+    <label>Cantitate:</label><br>
+    <input type="text" id="cantitate"><br><br>
+    <input type="button" value="Adaugă" onclick="adaugaProdus()">
+    <br><br>
+    <table id="tabelCumparaturi">
+        <tr>
+            <th>Nr.</th>
+            <th>Nume Produs</th>
+            <th>Cantitate</th>
+        </tr>
+    </table>
+</section>
